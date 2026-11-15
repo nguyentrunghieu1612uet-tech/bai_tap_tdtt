@@ -1,0 +1,9 @@
+# Tài liệu môn học (có bản quyền) và file nén trùng lặp – không đưa lên GitHub
+*.pdf
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
