@@ -7,6 +7,9 @@ Lời giải bài tập Python hằng tuần, viết bằng Python 3.
 |---------|----------|--------|
 | [`tuan3/`](tuan3) | Biểu thức, toán tử và nhập xuất dữ liệu | `bai33`–`bai40` (8) · `w2a1`–`w2a21` (21) |
 | [`tuan4/`](tuan4) | Cấu trúc điều khiển lựa chọn (if / elif / else) | `bai41`–`bai48` (8) · `w3a1`–`w3a17` (17) |
+| [`tuan5/`](tuan5) | Cấu trúc điều khiển vòng lặp (for / while) | `bai49`–`bai60` (12) · `w4a1`–`w4a15` (15) |
+
+**Tổng cộng:** 81 bài (28 bài trong bộ 100 bài · 53 bài tập tuần)
 
 - `baiXX.py` – bài trong bộ 100 bài code Python
 - `wNaX.py` – bài tập tuần N, câu X
