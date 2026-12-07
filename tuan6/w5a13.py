@@ -1,0 +1,1 @@
+def max_of_true(a,b): return max(a,b)
