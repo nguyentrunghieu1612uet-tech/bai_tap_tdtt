@@ -1,0 +1,5 @@
+a=input()
+m=input()
+n=input()
+a_moi=a.replace(m,n)
+print(a_moi)
